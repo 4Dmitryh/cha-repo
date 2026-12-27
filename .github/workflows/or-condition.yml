@@ -1,0 +1,10 @@
+name: Or Condition Demo
+on: push
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run for 4Dmiitryh
+        if: github.actor == '4Dmitryh' || github.actor == 'Dmitry4h'
+        run: echo "It is triggered by either 4Dmitryh or Dmitry4h"
+      
