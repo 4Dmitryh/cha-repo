@@ -1,15 +1,16 @@
-name: Hello World       #name of the workflow
-on: 
- - push   # Trigger with (on:)manually trigger a workflow run [ event-based, manual, scheduled,workflow ]
+name: GitHub Action Demo       #name of the workflow
+on: push   # Trigger with (on:)manually trigger a workflow run [ event-based, manual, scheduled,workflow ]
 jobs:   #jobs or set of instruction to run on a runner(os)
-  hello:        #name of the job 
+  action-demo:        #name of the job 
     runs-on: ubuntu-latest       # where the job will run (runner vm)
     steps:                       #action to do
-      - name: Hello Step
-        run: |       # to run multiple cli command use pipe(|)
-          echo "Welcome to GHA" 
-          echo "Hello, ${{ vars.MY_NAME }}"
-          echo "this is the password: ${{ secrets.DOCKER_PASSWORD }}"
+      - name: Checkout the code
+        uses: actions/checkout@v4
+      - name: Print index.html file
+        run: cat index.html
+        
+                      
+        
 
 
       
