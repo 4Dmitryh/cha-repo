@@ -1,0 +1,11 @@
+name: Hello World #name of the workflow
+on: workflow_dispatch # Trigger with (on:)manually trigger a workflow run
+jobs:   #jobs or set of instruction to run on a runner(os)
+  hello:        #name of the job 
+    runs-on: ubuntu-latest       # where the job will run
+    steps:                       #action to do
+      - name: Hello Step
+        run: echo "Welcome to GHA"  #a command to run
+                
+    
+    
