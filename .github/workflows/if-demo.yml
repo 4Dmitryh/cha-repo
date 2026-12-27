@@ -12,4 +12,4 @@ jobs:
         if: github.ref == "refs/head/main"
         run: echo "Running  in main branch"
       - name: Run this step
-        run: echo "Running this step in main branch"
+        run: echo "Running this step"
