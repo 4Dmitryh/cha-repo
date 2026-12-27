@@ -5,7 +5,7 @@ jobs:   #jobs or set of instruction to run on a runner(os)
     runs-on: ubuntu-latest       # where the job will run (runner vm)
     steps:                       #action to do
       - name: Checkout the code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4    #copy the repository file unto the runner
       - name: Print index.html file
         run: cat index.html
         
