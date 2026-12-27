@@ -7,7 +7,7 @@ jobs:   #jobs or set of instruction to run on a runner(os)
     steps:                       #action to do
       - name: Hello Step
         run: |       # to run multiple cli command use pipe(|)
-          echo "Welcome to GHA"  #a command to run
+          echo "Welcome to GHA" 
           echo "Hello, ${{ vars.MYNAME }}"
 
       
