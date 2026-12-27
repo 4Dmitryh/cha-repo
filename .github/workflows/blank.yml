@@ -2,12 +2,28 @@ name: Hello World       #name of the workflow
 on: workflow_dispatch    # Trigger with (on:)manually trigger a workflow run
 jobs:   #jobs or set of instruction to run on a runner(os)
   hello:        #name of the job 
-    runs-on: ubuntu-latest       # where the job will run
+    runs-on: ubuntu-latest       # where the job will run (runner vm)
     steps:                       #action to do
       - name: Hello Step
         run: |       # to run multiple cli command use pipe(|)
           echo "Welcome to GHA"  #a command to run
           echo "This is line 2"
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build Step
+        run: echo " A demo build"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test Phase
+        run: echo "Running test cases"
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy step
+        run: echo "Deploying the app"
+      
                 
     
     
