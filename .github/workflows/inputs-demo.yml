@@ -6,7 +6,7 @@ on:
         description: Choose the environment to deploy
         required: true
         default: dev
-        options:
+        choice:
           - dev
           - test
           - prod
