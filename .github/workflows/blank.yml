@@ -1,7 +1,6 @@
 name: Hello World       #name of the workflow
 on: 
- - push
- - workflow_dispatch    # Trigger with (on:)manually trigger a workflow run [ event-based, manual, scheduled,workflow ]
+ - push   # Trigger with (on:)manually trigger a workflow run [ event-based, manual, scheduled,workflow ]
 jobs:   #jobs or set of instruction to run on a runner(os)
   hello:        #name of the job 
     runs-on: ubuntu-latest       # where the job will run (runner vm)
@@ -9,7 +8,7 @@ jobs:   #jobs or set of instruction to run on a runner(os)
       - name: Hello Step
         run: |       # to run multiple cli command use pipe(|)
           echo "Welcome to GHA"  #a command to run
-          echo  echo "Hello, ${{ vars.MYNAME }}"
+          echo "Hello, ${{ vars.MYNAME }}"
 
       
                 
